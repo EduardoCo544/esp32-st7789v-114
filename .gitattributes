@@ -1,0 +1,14 @@
+# Normalizar saltos de linea a LF para compatibilidad entre Windows y WSL (Debian)
+* text=auto eol=lf
+
+# Archivos binarios
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.bmp binary
+*.bin binary
+*.elf binary
+*.pdf binary
+*.zip binary
