@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 565" width="940" height="565" font-family="Segoe UI, Arial, sans-serif">
+  <!-- Fondo -->
+  <rect width="940" height="565" rx="16" fill="#0f172a"/>
+  <rect x="1" y="1" width="938" height="563" rx="15" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Titulo -->
+  <text x="470" y="38" text-anchor="middle" fill="#f8fafc" font-size="20" font-weight="700">
+    Conexión ESP32 DevKit v1 ↔ TFT LCD IPS 1.14&quot; ST7789V
+  </text>
+  <text x="470" y="60" text-anchor="middle" fill="#94a3b8" font-size="13">
+    Panel NFP114H-01AF (135×240) • Interfaz 4-SPI (VSPI) • PCB Ver:1.1 (3.3 V alimentación y lógica)
+  </text>
+
+  <!-- Tarjeta ESP32 (Izquierda) -->
+  <rect x="40" y="88" width="265" height="400" rx="12" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+  <rect x="40" y="88" width="265" height="46" rx="12" fill="#1d4ed8"/>
+  <rect x="40" y="118" width="265" height="16" fill="#1d4ed8"/>
+  <text x="172" y="116" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">ESP32 DevKit v1 (WROOM)</text>
+
+  <!-- Tarjeta TFT ST7789V (Derecha) -->
+  <rect x="635" y="88" width="265" height="400" rx="12" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+  <rect x="635" y="88" width="265" height="46" rx="12" fill="#0f766e"/>
+  <rect x="635" y="118" width="265" height="16" fill="#0f766e"/>
+  <text x="767" y="116" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">TFT 1.14&quot; ST7789V (J1)</text>
+
+  <!-- 1. GND -->
+  <line x1="305" y1="166" x2="635" y2="166" stroke="#94a3b8" stroke-width="4"/>
+  <circle cx="305" cy="166" r="6" fill="#94a3b8"/>
+  <circle cx="635" cy="166" r="6" fill="#94a3b8"/>
+  <rect x="56" y="151" width="234" height="30" rx="6" fill="#0f172a" stroke="#475569"/>
+  <text x="278" y="171" text-anchor="end" fill="#e2e8f0" font-size="13" font-weight="700">GND</text>
+  <text x="68" y="171" fill="#94a3b8" font-size="11">Tierra común</text>
+  <rect x="650" y="151" width="234" height="30" rx="6" fill="#0f172a" stroke="#475569"/>
+  <text x="662" y="171" fill="#e2e8f0" font-size="13" font-weight="700">GND</text>
+  <text x="872" y="171" text-anchor="end" fill="#94a3b8" font-size="11">Cable negro</text>
+  <text x="470" y="158" text-anchor="middle" fill="#cbd5e1" font-size="11">Masa común (0 V)</text>
+
+  <!-- 2. 3V3 -> VCC -->
+  <line x1="305" y1="208" x2="635" y2="208" stroke="#ef4444" stroke-width="4"/>
+  <circle cx="305" cy="208" r="6" fill="#ef4444"/>
+  <circle cx="635" cy="208" r="6" fill="#ef4444"/>
+  <rect x="56" y="193" width="234" height="30" rx="6" fill="#0f172a" stroke="#ef4444"/>
+  <text x="278" y="213" text-anchor="end" fill="#fca5a5" font-size="13" font-weight="700">3V3</text>
+  <text x="68" y="213" fill="#fca5a5" font-size="11">Salida 3.3 V</text>
+  <rect x="650" y="193" width="234" height="30" rx="6" fill="#0f172a" stroke="#ef4444"/>
+  <text x="662" y="213" fill="#fca5a5" font-size="13" font-weight="700">VCC</text>
+  <text x="872" y="213" text-anchor="end" fill="#fca5a5" font-size="11">Solo 3.3 V (rojo)</text>
+  <text x="470" y="200" text-anchor="middle" fill="#fca5a5" font-size="11" font-weight="700">Alimentación 3.3 V (NO usar 5 V)</text>
+
+  <!-- 3. GPIO 18 -> SCL -->
+  <line x1="305" y1="250" x2="635" y2="250" stroke="#eab308" stroke-width="4"/>
+  <circle cx="305" cy="250" r="6" fill="#eab308"/>
+  <circle cx="635" cy="250" r="6" fill="#eab308"/>
+  <rect x="56" y="235" width="234" height="30" rx="6" fill="#0f172a" stroke="#eab308"/>
+  <text x="278" y="255" text-anchor="end" fill="#fde047" font-size="13" font-weight="700">GPIO 18 (D18)</text>
+  <text x="68" y="255" fill="#94a3b8" font-size="11">VSPI SCLK</text>
+  <rect x="650" y="235" width="234" height="30" rx="6" fill="#0f172a" stroke="#eab308"/>
+  <text x="662" y="255" fill="#fde047" font-size="13" font-weight="700">SCL / SCK</text>
+  <text x="872" y="255" text-anchor="end" fill="#94a3b8" font-size="11">Cable amarillo</text>
+  <text x="470" y="242" text-anchor="middle" fill="#fde047" font-size="11">Reloj SPI (20 MHz)</text>
+
+  <!-- 4. GPIO 23 -> SDA -->
+  <line x1="305" y1="292" x2="635" y2="292" stroke="#22c55e" stroke-width="4"/>
+  <circle cx="305" cy="292" r="6" fill="#22c55e"/>
+  <circle cx="635" cy="292" r="6" fill="#22c55e"/>
+  <rect x="56" y="277" width="234" height="30" rx="6" fill="#0f172a" stroke="#22c55e"/>
+  <text x="278" y="297" text-anchor="end" fill="#86efac" font-size="13" font-weight="700">GPIO 23 (D23)</text>
+  <text x="68" y="297" fill="#94a3b8" font-size="11">VSPI MOSI</text>
+  <rect x="650" y="277" width="234" height="30" rx="6" fill="#0f172a" stroke="#22c55e"/>
+  <text x="662" y="297" fill="#86efac" font-size="13" font-weight="700">SDA / MOSI</text>
+  <text x="872" y="297" text-anchor="end" fill="#94a3b8" font-size="11">Cable verde</text>
+  <text x="470" y="284" text-anchor="middle" fill="#86efac" font-size="11">Datos SPI (Master → Display)</text>
+
+  <!-- 5. GPIO 22 -> RES -->
+  <line x1="305" y1="334" x2="635" y2="334" stroke="#f97316" stroke-width="4"/>
+  <circle cx="305" cy="334" r="6" fill="#f97316"/>
+  <circle cx="635" cy="334" r="6" fill="#f97316"/>
+  <rect x="56" y="319" width="234" height="30" rx="6" fill="#0f172a" stroke="#f97316"/>
+  <text x="278" y="339" text-anchor="end" fill="#fdba74" font-size="13" font-weight="700">GPIO 22 (D22)</text>
+  <text x="68" y="339" fill="#94a3b8" font-size="11">Salida GPIO</text>
+  <rect x="650" y="319" width="234" height="30" rx="6" fill="#0f172a" stroke="#f97316"/>
+  <text x="662" y="339" fill="#fdba74" font-size="13" font-weight="700">RES / RST</text>
+  <text x="872" y="339" text-anchor="end" fill="#94a3b8" font-size="11">Cable naranja</text>
+  <text x="470" y="326" text-anchor="middle" fill="#fdba74" font-size="11">Reset por hardware</text>
+
+  <!-- 6. GPIO 21 -> DC -->
+  <line x1="305" y1="376" x2="635" y2="376" stroke="#38bdf8" stroke-width="4"/>
+  <circle cx="305" cy="376" r="6" fill="#38bdf8"/>
+  <circle cx="635" cy="376" r="6" fill="#38bdf8"/>
+  <rect x="56" y="361" width="234" height="30" rx="6" fill="#0f172a" stroke="#38bdf8"/>
+  <text x="278" y="381" text-anchor="end" fill="#7dd3fc" font-size="13" font-weight="700">GPIO 21 (D21)</text>
+  <text x="68" y="381" fill="#94a3b8" font-size="11">Salida GPIO</text>
+  <rect x="650" y="361" width="234" height="30" rx="6" fill="#0f172a" stroke="#38bdf8"/>
+  <text x="662" y="381" fill="#7dd3fc" font-size="13" font-weight="700">DC / RS</text>
+  <text x="872" y="381" text-anchor="end" fill="#94a3b8" font-size="11">Cable azul</text>
+  <text x="470" y="368" text-anchor="middle" fill="#7dd3fc" font-size="11">Selección Data / Command</text>
+
+  <!-- 7. GPIO 5 -> CS -->
+  <line x1="305" y1="418" x2="635" y2="418" stroke="#a855f7" stroke-width="4"/>
+  <circle cx="305" cy="418" r="6" fill="#a855f7"/>
+  <circle cx="635" cy="418" r="6" fill="#a855f7"/>
+  <rect x="56" y="403" width="234" height="30" rx="6" fill="#0f172a" stroke="#a855f7"/>
+  <text x="278" y="423" text-anchor="end" fill="#d8b4fe" font-size="13" font-weight="700">GPIO 5 (D5)</text>
+  <text x="68" y="423" fill="#94a3b8" font-size="11">VSPI CS</text>
+  <rect x="650" y="403" width="234" height="30" rx="6" fill="#0f172a" stroke="#a855f7"/>
+  <text x="662" y="423" fill="#d8b4fe" font-size="13" font-weight="700">CS</text>
+  <text x="872" y="423" text-anchor="end" fill="#94a3b8" font-size="11">Cable morado</text>
+  <text x="470" y="410" text-anchor="middle" fill="#d8b4fe" font-size="11">Chip Select (activo en bajo)</text>
+
+  <!-- 8. GPIO 4 -> BLK -->
+  <line x1="305" y1="460" x2="635" y2="460" stroke="#f8fafc" stroke-width="4"/>
+  <circle cx="305" cy="460" r="6" fill="#f8fafc"/>
+  <circle cx="635" cy="460" r="6" fill="#f8fafc"/>
+  <rect x="56" y="445" width="234" height="30" rx="6" fill="#0f172a" stroke="#cbd5e1"/>
+  <text x="278" y="465" text-anchor="end" fill="#f8fafc" font-size="13" font-weight="700">GPIO 4 (D4)</text>
+  <text x="68" y="465" fill="#94a3b8" font-size="11">GPIO / PWM</text>
+  <rect x="650" y="445" width="234" height="30" rx="6" fill="#0f172a" stroke="#cbd5e1"/>
+  <text x="662" y="465" fill="#f8fafc" font-size="13" font-weight="700">BLK / BL</text>
+  <text x="872" y="465" text-anchor="end" fill="#94a3b8" font-size="11">Cable blanco</text>
+  <text x="470" y="452" text-anchor="middle" fill="#e2e8f0" font-size="11">Backlight (Alto = encendido)</text>
+
+  <!-- Aviso inferior -->
+  <rect x="40" y="508" width="860" height="38" rx="8" fill="#451a03" stroke="#d97706" stroke-width="1.5"/>
+  <text x="470" y="532" text-anchor="middle" fill="#fde68a" font-size="12.5" font-weight="600">
+    IMPORTANTE: Desconecta el USB antes de cablear y guíate siempre por el nombre impreso (serigrafía) en J1 y en tu ESP32.
+  </text>
+</svg>

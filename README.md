@@ -17,7 +17,7 @@ Según la serigrafía de la placa y el cable flexible (FPC):
 
 ## Conexiones sugeridas (J1 ↔ ESP32 DevKit v1)
 
-Los pines pueden ajustarse en [`main/display_config.h`](main/display_config.h).
+Consulta el diagrama gráfico y el mapa físico completo en [`docs/wiring.md`](docs/wiring.md) (y el diagrama SVG en [`docs/wiring-diagram.svg`](docs/wiring-diagram.svg)). Los pines pueden ajustarse en [`main/display_config.h`](main/display_config.h).
 
 | Pin en módulo (`J1`) | Función | GPIO ESP32 | Notas |
 | :--- | :--- | :--- | :--- |
